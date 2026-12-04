@@ -2,7 +2,7 @@
 name = "mirror-switch"
 version = "1.0.0"
 edition = "2021"
-rust-version = "1.95"
+rust-version = "1.99"
 description = "A fast, safe Rust mirror switcher for rustup and cargo, built with egui"
 authors = ["MirrorSwitch contributors"]
 license = "MIT"
