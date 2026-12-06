@@ -188,7 +188,7 @@ pub fn apply_style(ctx: &egui::Context, mode: ThemeMode) {
     visuals.window_fill = palette.panel;
     visuals.extreme_bg_color = palette.surface_2;
     visuals.faint_bg_color = palette.surface_2;
-    visuals.code_bg_color = palette.surface_3;
+    visuals.code.bg_color = palette.surface_3;
     visuals.text_edit_bg_color = Some(palette.surface_2);
     visuals.window_stroke = Stroke::new(1.0_f32, palette.border);
     visuals.window_corner_radius = CornerRadius::same(14);

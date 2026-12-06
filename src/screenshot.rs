@@ -10,9 +10,9 @@ pub fn save_png(path: &Path, image: &ColorImage) -> Result<()> {
         std::fs::create_dir_all(parent)
             .with_context(|| format!("无法创建截图目录 {}", parent.display()))?;
     }
-    let [width, height] = image.size;
+    let [width, height] = image.resolution();
     let mut rgba = Vec::with_capacity(width * height * 4);
-    for pixel in &image.pixels {
+    for pixel in image.pixels() {
         let [r, g, b, a] = pixel.to_array();
         rgba.extend_from_slice(&[r, g, b, a]);
     }

@@ -1058,7 +1058,7 @@ impl MirrorSwitchApp {
 
                 ui.with_layout(Layout::bottom_up(Align::LEFT), |ui| {
                     ui.label(
-                        RichText::new(format!("v{APP_VERSION} · egui 0.37"))
+                        RichText::new(format!("v{APP_VERSION} · egui 0.38"))
                             .size(10.0)
                             .color(palette.faint),
                     );
